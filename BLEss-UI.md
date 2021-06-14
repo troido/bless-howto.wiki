@@ -20,7 +20,7 @@ Finally, `BlessScanActivity` is a ready to go activity that provides its own `Li
 
 Below you can see UML class diagram that represents the dependencies between these three classes.
 
-![Bless ui activities UML class diagram](../screens/bless-ui-activities-uml-class-diagramm.svg)
+![Bless ui activities UML class diagram](/images/bless-ui-activities-uml-class-diagramm.svg)
 Additional info for the picture:</br>
 *italic text* - abstract classes, fields, methods</br>
 normal text - normal classes, fields, methods</br>
