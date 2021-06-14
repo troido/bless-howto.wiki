@@ -1,0 +1,1 @@
+BLESS is a set of Android libraries that makes work with Android BLE framework easier.
