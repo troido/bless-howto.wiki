@@ -21,6 +21,7 @@ Finally, `BlessScanActivity` is a ready to go activity that provides its own `Li
 Below you can see UML class diagram that represents the dependencies between these three classes.
 
 ![Bless ui activities UML class diagram](./images/bless-ui-activities-uml-class-diagramm.svg)
+
 Additional info for the picture:</br>
 *italic text* - abstract classes, fields, methods</br>
 normal text - normal classes, fields, methods</br>
@@ -29,7 +30,7 @@ normal text - normal classes, fields, methods</br>
 
 Other part of the bless-ui is the abstract `BleConnectService`, It has basic methods to `connect`, `disconnetc`, `requestMtu`, etc. and abstract callback methods that will be invoked in an instance of this service. Uml class diagram is presented below.
 
-![Bless ui service UML class diagram](../screens/bless-ui-connect-service-uml-class-diagramm.svg)
+![Bless ui service UML class diagram](./images/bless-ui-connect-service-uml-class-diagramm.svg)
 Additional info for the picture:</br>
 *italic text* - abstract classes, fields, methods</br>
 normal text - normal classes, fields, methods</br>
@@ -39,7 +40,7 @@ normal text - normal classes, fields, methods</br>
 Another abstract service is `BleScanService`. We can start and stop scan by running/stopping the service that derives from it.
 Uml class diagram is presented below.
 
-![Bless ui service UML class diagram](../screens/bless-ui-scan-service-uml-class-diagramm.svg)
+![Bless ui service UML class diagram](./images/bless-ui-scan-service-uml-class-diagramm.svg)
 Additional info for the picture:</br>
 *italic text* - abstract classes, fields, methods</br>
 normal text - normal classes, fields, methods</br>
@@ -85,7 +86,7 @@ You can customize scanning by adding `ScanSettings` or a `ScanFilter`
 
 The result looks like that
 
-![Bless Scan Activity](../screens/bless-scan.png)
+![Bless Scan Activity](./images/bless-scan.png)
 
 ## ListScanActivity
 
@@ -190,7 +191,7 @@ class CustomScanningActivity : ListScanActivity<ScanResult>() {
 
 The result looks like that
 
-![List Scan Activity](../screens/list-scan.png)
+![List Scan Activity](./images/list-scan.png)
 
 With `getListForAdapter(deviceList: List<T>)` you can change the list before it gets passed to the adapter.
 If the whole List should just be forwarded you can return `deviceList`.
@@ -262,7 +263,7 @@ class CounterActivity : ScanActivity() {
 
 The result looks like that
 
-![Counter Activity](../screens/counter-scan.png)
+![Counter Activity](./images/counter-scan.png)
 
 ## BleConnectService
 
